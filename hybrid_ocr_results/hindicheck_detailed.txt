@@ -1,0 +1,448 @@
+Image: hindicheck.png
+Method: hybrid
+Lines found: 94
+
+=== COMBINED RESULTS ===
+Line 1: 2.
+  Confidence: 0.998 | Method: doctr
+
+Line 2: REGIONAL OFFICE, UP. POLLUTION CONTROL BOARD, NOIDA
+  Confidence: 0.975 | Method: doctr
+
+Line 3: 3.
+  Confidence: 0.970 | Method: doctr
+
+Line 4: की
+  Confidence: 0.960 | Method: tesseract
+
+Line 5: के
+  Confidence: 0.960 | Method: tesseract
+
+Line 6: के क्रम
+  Confidence: 0.950 | Method: tesseract
+
+Line 7: | क्षेत्रीय अधिकारी
+  Confidence: 0.937 | Method: tesseract
+
+Line 8: के विरूद्ध
+  Confidence: 0.935 | Method: tesseract
+
+Line 9: के अन्तर्गत अभियोजन दायर
+  Confidence: 0.925 | Method: tesseract
+
+Line 10: दिनांक
+  Confidence: 0.920 | Method: tesseract
+
+Line 11: 14, M/s Nogr Greentech Private (Phoesix Bools Private Limited), Plot No. C-56/8, Sector-62, Noida, Uttar
+  Confidence: 0.919 | Method: doctr
+
+Line 12: किये जाने के सम्बन्ध में |
+  Confidence: 0.918 | Method: tesseract
+
+Line 13: प्रदूषण नियंत्रण बोर्ड की ओर से इस पत्र के माध्यम से निम्न परियोजनाओं के विरूद्ध अभियोजन दायर
+  Confidence: 0.915 | Method: tesseract
+
+Line 14: एफ.ए., निजामुद्दीन ईस्ट, नई दिल्‍ली को इस अनुरोध के साथ
+  Confidence: 0.905 | Method: tesseract
+
+Line 15: M/s R R Trends Private Limited, Plot1 No. B-34/4, Sector-59, Noida, Uttar Pradesh-201301
+  Confidence: 0.892 | Method: doctr
+
+Line 16: कि बोर्ड मुख्यालय के पत्रांक एच
+  Confidence: 0.888 | Method: tesseract
+
+Line 17: अनुपालन में जिला एवं Wa न्यायालय, गौतमदुद्धनगर में wow प्रदूषण नियंत्रण बोर्ड की ओर से
+  Confidence: 0.885 | Method: tesseract
+
+Line 18: Commission under Sectlon 14 ofthe Act, the Member Secrelary,
+  Confidence: 0.878 | Method: doctr
+
+Line 19: 3. Mis Kants Enterpriscs Pvt Ltd, Plot No: A-38, Sector-80, Noida, Uttar Pradeah-201301
+  Confidence: 0.875 | Method: doctr
+
+Line 20: निर्देश भी निर्गत
+  Confidence: 0.870 | Method: tesseract
+
+Line 21: 8.
+  Confidence: 0.870 | Method: tesseract
+
+Line 22: 2. M/s Door Devices Manufacturing Company, Plot No. C-34, Socior-08, Noida, Uttar Pradesh-20130]
+  Confidence: 0.864 | Method: doctr
+
+Line 23: Sector-52, Noid, Uttar
+  Confidence: 0.863 | Method: tesseract
+
+Line 24: 3. श्री अंकित वर्मा, अधिवक्ता,
+  Confidence: 0.862 | Method: tesseract
+
+Line 25: वाद दायर किये जाने हेतु आवश्यक कार्ययाही करने का कष्ट करें] |
+  Confidence: 0.853 | Method: tesseract
+
+Line 26: उपरोक्त के क्रम में सदस्य सचिव, soNo प्रदूषण नियंत्रण बोर्ड द्वारा अपने पत्रांक एच 25249
+  Confidence: 0.850 | Method: tesseract
+
+Line 27: fod जाने हेतु आपको अधिकृत किया जाता है| |
+  Confidence: 0.849 | Method: tesseract
+
+Line 28: * UPPCB or amr officer nominated by hint is authorized to and shall also initiate action for prosecution
+  Confidence: 0.842 | Method: tesseract
+
+Line 29: M/s Adagi Enterprises Ltd., Plot No.
+  Confidence: 0.840 | Method: tesseract
+
+Line 30: 5. M/s MMR Seba Infrastructure Pvt Lid, Plot No.
+  Confidence: 0.838 | Method: tesseract
+
+Line 31: 7. Ms Sports and Leisure apparel Lid, Plot) No. B-207A, Phaso-II, Noida, Uttar Pradesh-201301
+  Confidence: 0.837 | Method: doctr
+
+Line 32: आयोग निर्देशों के अनुपालनार्थ राष्ट्रीय राजघानी क्षेत्र और
+  Confidence: 0.835 | Method: tesseract
+
+Line 33: विषय:-राष्ट्रीय राजघानी क्षेत्र और निंकटवर्ती क्षेत्रों में ara गुणवत्ता प्रबन्धन आयोग' अधिनियम,
+  Confidence: 0.832 | Method: tesseract
+
+Line 34: 16. MsAdagi Enterpriscs Lid., Plot No. C-20/1A/10, Sector-62, Noida, Uttar Pradesh-201301
+  Confidence: 0.832 | Method: doctr
+
+Line 35: “veda exevelse of powers of the
+  Confidence: 0.830 | Method: tesseract
+
+Line 36: 8 M/s Uflex Limited, Plot No. C-$-8 &
+  Confidence: 0.830 | Method: tesseract
+
+Line 37: .. att आदेश निर्यत किये जाते हैं| ao आयोग द्वारा जारी wht आदेश में अन्य निर्देशों के अतिरिक्त निम्न
+  Confidence: 0.821 | Method: tesseract
+
+Line 38: 8. M/s Uflex Limited, Plot No. C-S-8 & 17-18, Sector-57, Noida, Uttar Pradesh-201301
+  Confidence: 0.821 | Method: doctr
+
+Line 39: IdJoining.Areas. Act, 2021 against the sald Unit.
+  Confidence: 0.811 | Method: doctr
+
+Line 40: M/s Nolde Cyber Park Pvt Lid., Plot No. C-28-29, Sector-62, Nolda, Utter
+  Confidence: 0.804 | Method: tesseract
+
+Line 41: 12 PlotNo, C-56/1, Sector-62, Noida (Project Proponent Owner Shri) Jyant Gool), Uttar Pradesb-201301
+  Confidence: 0.803 | Method: doctr
+
+Line 42: जाते saa निर्वेशों की अयहेलना किये जाने पर मा0 आयोग द्वारा सम्यन्धित
+  Confidence: 0.799 | Method: tesseract
+
+Line 43: .. किये जाने tg क्षेज्नीय अधिकारी /सहायक पर्यावरण अभियन्ता/सहायक वैज्ञानिक अधिकारी को नामित किया
+  Confidence: 0.798 | Method: tesseract
+
+Line 44: of the Comoission for Air Quality Management लि National Capital Region and
+  Confidence: 0.787 | Method: tesseract
+
+Line 45: की घारा
+  Confidence: 0.785 | Method: tesseract
+
+Line 46: 3, Mfs Kants Enterprises Pyt Ltd, Plot No: A-38, Sector-80, Noids, Uttar
+  Confidence: 0.782 | Method: tesseract
+
+Line 47: तदानुसार बोर्ड मुख्यालय के vate wa
+  Confidence: 0.782 | Method: tesseract
+
+Line 48: Wag sae को Pde व ag went कारकों को प्रतियन्धित किये जाने हेतु निर्देश जारी किये
+  Confidence: 0.781 | Method: tesseract
+
+Line 49: ss क्षेत्रीय कार्यालय उत्तर प्रदेश प्रदूषण नियंत्रण as, sear
+  Confidence: 0.774 | Method: tesseract
+
+Line 50: 2025 दिनांक 06.03.2025 द्वारा MO म्यायालय में मा0 राष्ट्रीय राजघानी क्षेत्र और
+  Confidence: 0.770 | Method: tesseract
+
+Line 51: Adjoining Areas Act, 202] against the sald Unit.” | : : कि |
+  Confidence: 0.768 | Method: tesseract
+
+Line 52: निकटवर्ती dat में वायु गुणवत्ता weet आयोग अधिनियम,
+  Confidence: 0.766 | Method: tesseract
+
+Line 53: 2. मुख्य विधि अधिकारी (90). sooo प्रदूषण नियंत्रण वोर्ड, लखनऊ | !
+  Confidence: 0.762 | Method: tesseract
+
+Line 54: में श्री अंकित वर्मा, अधिवक्ता से समन्वय स्थापित कर जिला एवं wa न्यायालय, गौतमबुद्धनगर में GoM .
+  Confidence: 0.759 | Method: tesseract
+
+Line 55: "गया हैं। ।
+  Confidence: 0.757 | Method: tesseract
+
+Line 56: Seotor62, Noida, Uttar
+  Confidence: 0.757 | Method: tesseract
+
+Line 57: under sectlon 14 d the Comanisslon for Air Quallty Management Ix National Capital Reglon and
+  Confidence: 0.755 | Method: doctr
+
+Line 58: Phot No, ८2677, Sector-62, Noida (Project Proponent Owner Shri Jyant Goel), Uttar
+  Confidence: 0.753 | Method: tesseract
+
+Line 59: सदस्य सचिव महोदय, wom प्रदूषण नियंत्रण बोर्ड, लखनऊ। || .
+  Confidence: 0.739 | Method: tesseract
+
+Line 60: ant 44 के अन्तर्गत अभियोजनात्मक कार्यवाही ty
+  Confidence: 0.721 | Method: tesseract
+
+Line 61: 7. लि Sports and Leisare epparel Ltd, Plot No. B-207A, Phnso-II, Noida, Uttar
+  Confidence: 0.712 | Method: tesseract
+
+Line 62: aaa कार्यालय, wou प्रदूषण नियंत्रण बोर्ड, |
+  Confidence: 0.711 | Method: tesseract
+
+Line 63: 9, Mis V2 Smust Manofscturing Pvt Lad, Plot No, 0-39 & 40, 5०9०-59, Noida, Unar
+  Confidence: 0.707 | Method: tesseract
+
+Line 64: .
+  Confidence: 0.700 | Method: tesseract
+
+Line 65: 2 | | i | मवदीय
+  Confidence: 0.698 | Method: tesseract
+
+Line 66: प्रतिलिपि--निम्नलिखितत को सूचनार्थ एवं अग्रिम आवश्यक कार्यवाशी हेतु प्रेषित। |
+  Confidence: 0.687 | Method: tesseract
+
+Line 67: जाते हैं- |
+  Confidence: 0.687 | Method: tesseract
+
+Line 68: *.... निकटवर्ती क्षेत्रों में वायु गुणवत्ता
+  Confidence: 0.683 | Method: tesseract
+
+Line 69: MéS A Tex International, Plot No. 0-30 ,Soctor-59, Noida, Utar
+  Confidence: 0.672 | Method: tesseract
+
+Line 70: "7... सा0 राष्ट्रीय -राणघानी क्षेत्र और Poni ast में arg गुणवत्ता saat आयोग arr समय-समय
+  Confidence: 0.645 | Method: tesseract
+
+Line 71: 4. M/s Quality Spares Lnternational, Plot No.
+  Confidence: 0.644 | Method: tesseract
+
+Line 72: & M/s Qusntam International Pvi Lid, Plot No, 8-07, Sector-57, Noida, Uttar
+  Confidence: 0.640 | Method: tesseract
+
+Line 73: | pI
+  Confidence: 0.635 | Method: tesseract
+
+Line 74: Phase-2, Nolds, Utter
+  Confidence: 0.623 | Method: tesseract
+
+Line 75: f ate
+  Confidence: 0.623 | Method: doctr
+
+Line 76: dn exercise of powers
+  Confidence: 0.621 | Method: doctr
+
+Line 77: vaie: 121211 2)2 RS
+  Confidence: 0.585 | Method: doctr
+
+Line 78: y
+  Confidence: 0.575 | Method: doctr
+
+Line 79: at पूर्णादित्य प्रताप सिंड, . |, by
+  Confidence: 0.574 | Method: tesseract
+
+Line 80: सहायक पर्यावरण अमियन्ता, ; ao
+  Confidence: 0.570 | Method: tesseract
+
+Line 81: 7 i Lo a |
+  Confidence: 0.556 | Method: tesseract
+
+Line 82: * BOHO
+  Confidence: 0.554 | Method: doctr
+
+Line 83: focadi àt # arg YTUIEEIT 4a1 SirdT 319149, 2021 al SIRRT 14 a srepfer sfraer GRR
+  Confidence: 0.547 | Method: doctr
+
+Line 84: Pradesb-201301
+  Confidence: 0.531 | Method: doctr
+
+Line 85: |W eee er
+  Confidence: 0.523 | Method: tesseract
+
+Line 86: at
+  Confidence: 0.512 | Method: doctr
+
+Line 87: under section
+  Confidence: 0.510 | Method: tesseract
+
+Line 88: | |, दिनांक: (03 lease
+  Confidence: 0.498 | Method: tesseract
+
+Line 89: 78-4
+  Confidence: 0.470 | Method: tesseract
+
+Line 90: दि i
+  Confidence: 0.435 | Method: tesseract
+
+Line 91: agers | Lo
+  Confidence: 0.423 | Method: tesseract
+
+Line 92: सा0-625/ 2024 दिनांक
+  Confidence: 0.420 | Method: tesseract
+
+Line 93: ह
+  Confidence: 0.350 | Method: tesseract
+
+Line 94: . |
+  Confidence: 0.305 | Method: tesseract
+
+
+=== DocTR RESULTS ===
+Text: ae 041014 BaR waeT HAOT Pay 4e Hger
+REGIONAL OFFICE, UP. POLLUTION CONTROL BOARD, NOIDA
+vaie: 121211 2)2 RS
+fnfo: 1703 312025
+si yvifèea Hary fis,
+46140 444x01 3f4-01,
+aq saterd, 8OWO 4A4Y favr ate,
+her
+Ru-ua wran ax SfR Mecaol aaf *
+Tvraeif HaE SITT arffaa, 2021 a
+ERI 14 d srafe erfzores 2dure1 srega famd OTTH a HAE #1
+9JO wsea rrunar-it arr alg focadl aait 1 arg TUrgEeT 9a erar aRT 344-9144
+y
+HE4VT t ffrr 4 arg ueensnt axef at wfowferer frd GI EI Provr VITST fard
+onè 2 gE Pravit at SRéerit ford uI yR HTO snaT ZRI TAfEe se /eeur d fmg
+a-dr atrèxr frfa fd urè 8I HIO amr GRT 3O 1 euT * S1 Artrif d arfRa fE
+Pd sf frfa Pa orreè 8-
+dn exercise of powers
+Commission under Sectlon 14 ofthe Act, the Member Secrelary,
+UPPCB or o officer nominaled hin is authorised to and shall also Inltlate actlon Jor prosecutlon
+under sectlon 14 d the Comanisslon for Air Quallty Management Ix National Capital Reglon and
+IdJoining.Areas. Act, 2021 against the sald Unit.
+Bydav d 8h4 * HAR Hfd, 309O HEN frr ai GTI ayh 4a12 va 25249
+-1 /8-625 /2025 Rto 06.03.2025 GRI HTO 4141014 * HTO ve4 arour a aitr
+faaserdi af # aTS TV4el yaRE eire Artit a arqyrorTf vetT XIVTSTT-T a 3i7
+focadi àt # arg YTUIEEIT 4a1 SirdT 319149, 2021 al SIRRT 14 a srepfer sfraer GRR
+fad VIrT EU draite aed/uere yafaxvr af/ugje Aamfras 310318 aT Tfa Roar
+arqT B1
+Ugar ae 944184 * 4ale gy 22311 /8-1 / SID-825/2024 RHTO 07.01.2025 ds F54
+* ai oèa anf arfeagar a 94494 venfger Ar forert paf PIa RIROR, aga H BOHO
+XESU Frfaer atd tft sir a TH VA d HE44 a fIFT aRaurelt de fve sifipur 3R48
+fax WIT tg ai4at arfeqr fasar VTCT 81
+1. MS A Tex International, PlotNo. D-30 Soctor-59, Noida, Uttar Pradesb-201301
+2. M/s Door Devices Manufacturing Company, Plot No. C-34, Socior-08, Noida, Uttar Pradesh-20130]
+3. Mis Kants Enterpriscs Pvt Ltd, Plot No: A-38, Sector-80, Noida, Uttar Pradeah-201301
+Ms Quality Sparo International, Plot No. B-193, Phaso-2, Noids, Uttar Pradesh-201301
+M/s Quantnm Interoational Pvt Ltd., Plot No. B-07, Sector-57, Noida, Uttar Pradesh-201301
+M/s R R Trends Private Limited, Plot1 No. B-34/4, Sector-59, Noida, Uttar Pradesh-201301
+7. Ms Sports and Leisure apparel Lid, Plot) No. B-207A, Phaso-II, Noida, Uttar Pradesh-201301
+8. M/s Uflex Limited, Plot No. C-S-8 & 17-18, Sector-57, Noida, Uttar Pradesh-201301
+9. M/s V2 Smart Manafacturing Pvt Lid, Plotl No. D-39 & 40, Scctor-59, Noida, Uttar Pradesh-201301
+10. M/s Misun Pare Lights Pvt Lid, Plot No. B-83, Scctor-80, Noida, Uttar Pradesh-201301
+11. MsNoida Cyber Park PvtLid, Plot) No. C-28-29, Sector-62, Nolda, Uttar Pradeah-201301
+12 PlotNo, C-56/1, Sector-62, Noida (Project Proponent Owner Shri) Jyant Gool), Uttar Pradesb-201301
+13, M/s Fooders Elcotric mnd Enginecring Lud, Plot.No. C-04, Sector-80, Phasc-II, Noids, Uttar Pradesh-201301
+14, M/s Nogr Greentech Private (Phoesix Bools Private Limited), Plot No. C-56/8, Sector-62, Noida, Uttar
+Pradesb-201301
+15. MsMMR Saha Infrastructure Pvt Lad, Plot No. E-01, Sector-52, Noida, Uttar Pradesh-201301
+16. MsAdagi Enterpriscs Lid., Plot No. C-20/1A/10, Sector-62, Noida, Uttar Pradesh-201301
+madta
+>
+(dred vTaf)
+eTT afereend
+afofafc-frmdfafug a gun re aftrt SRRg arduret a ferI
+1. WARI wfua meteu, 304O Hgyer fa are, CR43
+2.
+fafr SIEERT (Ft0). JO4O HENAT fzavy titré, CR9HO
+3.
+silht arnf, S1f4q01, V-15
+T
+V5.g, Pronagedrt Ke, HE feret at gH ariu d HR
+f ate
+a 4a8 (y 2311/0-1/10-435, /2024 Rae 07.01.2025 d
+Sqgerr foretT ga WI -411ci4,
+* BOHO
+fravr ae air
+TR
+megenre
+HT
+at
+a
+415 ZRR fad uI èy 3114147 edqe 5 l be w1
+da arferortt
+
+=== TESSERACT RESULTS ===
+Text: 7 i Lo a |
+ss क्षेत्रीय कार्यालय उत्तर प्रदेश प्रदूषण नियंत्रण as, sear
+Re “REGIONAL OFFICE, U.P. POLLUTION CONTROL BOARD, NOIDA
+wig [28 शा... . ... ॥।. |
+| |, दिनांक: (03 lease
+at पूर्णादित्य प्रताप सिंड, . |, by
+सहायक पर्यावरण अमियन्ता, ; ao
+aaa कार्यालय, wou प्रदूषण नियंत्रण बोर्ड, |
+agers | Lo
+विषय:-राष्ट्रीय राजघानी क्षेत्र और निंकटवर्ती क्षेत्रों में ara गुणवत्ता प्रबन्धन आयोग' अधिनियम,
+की
+ant 44 के अन्तर्गत अभियोजनात्मक कार्यवाही ty
+किये जाने के सम्बन्ध में |
+दि i
+"7... सा0 राष्ट्रीय -राणघानी क्षेत्र और Poni ast में arg गुणवत्ता saat आयोग arr समय-समय
+Wag sae को Pde व ag went कारकों को प्रतियन्धित किये जाने हेतु निर्देश जारी किये
+जाते saa निर्वेशों की अयहेलना किये जाने पर मा0 आयोग द्वारा सम्यन्धित
+के विरूद्ध
+.. att आदेश निर्यत किये जाते हैं| ao आयोग द्वारा जारी wht आदेश में अन्य निर्देशों के अतिरिक्त निम्न
+निर्देश भी निर्गत
+जाते हैं- |
+“veda exevelse of powers of the
+wider Section 4 of the Act, the Member Secretary,
+* UPPCB or amr officer nominated by hint is authorized to and shall also initiate action for prosecution
+under section
+of the Comoission for Air Quality Management लि National Capital Region and
+Adjoining Areas Act, 202] against the sald Unit.” | : : कि |
+उपरोक्त के क्रम में सदस्य सचिव, soNo प्रदूषण नियंत्रण बोर्ड द्वारा अपने पत्रांक एच 25249
+78-4
+2025 दिनांक 06.03.2025 द्वारा MO म्यायालय में मा0 राष्ट्रीय राजघानी क्षेत्र और
+*.... निकटवर्ती क्षेत्रों में वायु गुणवत्ता
+आयोग निर्देशों के अनुपालनार्थ राष्ट्रीय राजघानी क्षेत्र और
+निकटवर्ती dat में वायु गुणवत्ता weet आयोग अधिनियम,
+की घारा
+के अन्तर्गत अभियोजन दायर
+.. किये जाने tg क्षेज्नीय अधिकारी /सहायक पर्यावरण अभियन्ता/सहायक वैज्ञानिक अधिकारी को नामित किया
+"गया हैं। ।
+तदानुसार बोर्ड मुख्यालय के vate wa
+दिनांक
+के क्रम
+में श्री अंकित वर्मा, अधिवक्ता से समन्वय स्थापित कर जिला एवं wa न्यायालय, गौतमबुद्धनगर में GoM .
+प्रदूषण नियंत्रण बोर्ड की ओर से इस पत्र के माध्यम से निम्न परियोजनाओं के विरूद्ध अभियोजन दायर
+fod जाने हेतु आपको अधिकृत किया जाता है| |
+.
+MéS A Tex International, Plot No. 0-30 ,Soctor-59, Noida, Utar
+2 M/s Door Devices Manufacturing Company, Plot Na. 0-34, Sector-08, Noida, Utter
+3, Mfs Kants Enterprises Pyt Ltd, Plot No: A-38, Sector-80, Noids, Uttar
+4. M/s Quality Spares Lnternational, Plot No.
+Phase-2, Nolds, Utter
+& M/s Qusntam International Pvi Lid, Plot No, 8-07, Sector-57, Noida, Uttar
+8.
+Treads Private Limited, Plot No. B-34/4, Sector-59, Noida, Uttar
+7. लि Sports and Leisare epparel Ltd, Plot No. B-207A, Phnso-II, Noida, Uttar
+8 M/s Uflex Limited, Plot No. C-$-8 &
+Seator-57, Noida, Uttar
+9, Mis V2 Smust Manofscturing Pvt Lad, Plot No, 0-39 & 40, 5०9०-59, Noida, Unar
+M/s Misgn Pore Lights Pvt Lid, Plot No. 8-83, Scotor 80, Noida, Utter
+M/s Nolde Cyber Park Pvt Lid., Plot No. C-28-29, Sector-62, Nolda, Utter
+Phot No, ८2677, Sector-62, Noida (Project Proponent Owner Shri Jyant Goel), Uttar
+43. M/s Foojers Edcotria and Enginccring Lid., Plot No. C-04, Sector-80, Phaso-II, Noida, Uttar
+44. M/s Nong Greentech Private (Phoenix Boole Private Limited), Plot No. C-56/8, Sector-62, Noida, Unar
+ह
+5. M/s MMR Seba Infrastructure Pvt Lid, Plot No.
+Sector-52, Noid, Uttar
+..
+M/s Adagi Enterprises Ltd., Plot No.
+Seotor62, Noida, Uttar
+2 | | i | मवदीय
+|W eee er
+| क्षेत्रीय अधिकारी
+प्रतिलिपि--निम्नलिखितत को सूचनार्थ एवं अग्रिम आवश्यक कार्यवाशी हेतु प्रेषित। |
+सदस्य सचिव महोदय, wom प्रदूषण नियंत्रण बोर्ड, लखनऊ। || .
+2. मुख्य विधि अधिकारी (90). sooo प्रदूषण नियंत्रण वोर्ड, लखनऊ | !
+3. श्री अंकित वर्मा, अधिवक्ता,
+एफ.ए., निजामुद्दीन ईस्ट, नई दिल्‍ली को इस अनुरोध के साथ
+कि बोर्ड मुख्यालय के पत्रांक एच
+सा0-625/ 2024 दिनांक
+के
+अनुपालन में जिला एवं Wa न्यायालय, गौतमदुद्धनगर में wow प्रदूषण नियंत्रण बोर्ड की ओर से
+वाद दायर किये जाने हेतु आवश्यक कार्ययाही करने का कष्ट करें] |
+| pI
+.
+| | । क्षेत्रीय अधिकारी
+. |
